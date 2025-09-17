@@ -1,0 +1,125 @@
+[
+  {
+    "drug": "DOXORUBICINA",
+    "interactions": [
+      {
+        "with": "TRASTUZUMAB u otros cardiotóxicos",
+        "mechanism": "Cardiotoxicidad aditiva/ secuencial",
+        "clinical_effect": "↑ riesgo de disfunción ventricular/IC",
+        "recommendation": "Evitar solapamiento si es posible; si se usa secuencia, espaciar y vigilar de cerca función cardiaca",
+        "monitoring": "Eco seriada (FEVI ± SLG) y biomarcadores (cTn/PN) según riesgo; signos/síntomas de IC",
+        "contraindicated": false,
+        "evidence": "SEFH",
+        "source": "SEFH — Interacciones farmacológicas en el tratamiento oncológico",
+        "source_page": "ver documento SEFH",
+        "raw_text": "Aumenta el riesgo de cardiotoxicidad si se asocia con otros fármacos cardiotóxicos (p. ej., trastuzumab). Vigilar función cardiaca y considerar espaciar/ajustar según clínica."
+      },
+      {
+        "with": "WARFARINA (antagonistas vitamina K)",
+        "mechanism": "Posible interacción farmacocinética",
+        "clinical_effect": "↑ INR / ↑ riesgo hemorrágico",
+        "recommendation": "Monitorizar INR con mayor frecuencia y ajustar dosis de anticoagulante",
+        "monitoring": "INR al inicio y tras cambios de dosis; vigilancia clínica",
+        "contraindicated": false,
+        "evidence": "SEFH",
+        "source": "SEFH — Interacciones farmacológicas en el tratamiento oncológico",
+        "source_page": "ver documento SEFH",
+        "raw_text": "Con anticoagulantes tipo warfarina: posible aumento del INR. Recomendación: monitorizar INR y ajustar dosis del anticoagulante."
+      }
+    ]
+  },
+  {
+    "drug": "TAMOXIFENO",
+    "interactions": [
+      {
+        "with": "Inhibidores CYP2D6 (fluoxetina, paroxetina, sertralina, etc.)",
+        "mechanism": "Inhibición de 2D6 ↓ formación de endoxifeno activo",
+        "clinical_effect": "↓ eficacia del tamoxifeno",
+        "recommendation": "Evitar si es posible; preferir antidepresivos sin inhibición relevante de CYP2D6 (p. ej., venlafaxina)",
+        "monitoring": "Seguimiento oncológico de eficacia; revisar medicación concomitante",
+        "contraindicated": false,
+        "evidence": "SEFH",
+        "source": "SEFH — Interacciones farmacológicas en el tratamiento oncológico",
+        "source_page": "ver documento SEFH",
+        "raw_text": "Inhibidores potentes/moderados de CYP2D6 reducen conversión a endoxifeno → menor eficacia. Evitar; preferir antidepresivos sin inhibición 2D6."
+      }
+    ]
+  },
+  {
+    "drug": "TRASTUZUMAB",
+    "interactions": [
+      {
+        "with": "ANTRACICLINAS (doxo/epi/dauno…) en secuencia o solapadas",
+        "mechanism": "Cardiotoxicidad acumulativa/ tipo II",
+        "clinical_effect": "↓ FEVI / IC, mayor si hay exposición previa a antraciclinas",
+        "recommendation": "Evitar solapamiento; después de antraciclinas, vigilancia estrecha y valorar espaciar",
+        "monitoring": "Eco cada ~3 meses (primer año) y según riesgo; interrumpir temporal si caída clínicamente significativa",
+        "contraindicated": false,
+        "evidence": "SEFH",
+        "source": "SEFH — Interacciones farmacológicas en el tratamiento oncológico",
+        "source_page": "ver documento SEFH",
+        "raw_text": "Asociado a disfunción ventricular; evitar combinación estrecha con antraciclinas o extremar vigilancia (eco seriado). Si hay caída de FEVI, valorar suspensión temporal."
+      }
+    ]
+  },
+  {
+    "drug": "SUNITINIB",
+    "interactions": [
+      {
+        "with": "Fármacos que prolongan QT / alteran electrolitos",
+        "mechanism": "Prolongación QTc / arritmógena",
+        "clinical_effect": "↑ riesgo de arritmias ventriculares",
+        "recommendation": "Evitar combinaciones de alto riesgo; corregir electrolitos; revisar QTc",
+        "monitoring": "PA en cada visita; ECG/QTc si síntomas o combinación de riesgo; electrolitos",
+        "contraindicated": false,
+        "evidence": "SEFH",
+        "source": "SEFH — Interacciones farmacológicas en el tratamiento oncológico",
+        "source_page": "ver documento SEFH",
+        "raw_text": "Riesgo de HTA y prolongación QTc. Control de PA en cada visita; vigilar QTc si se combina con otros fármacos que prolongan QT o alteran electrolitos."
+      },
+      {
+        "with": "Moduladores CYP3A4 (inhibidores/inductores potentes)",
+        "mechanism": "Sustrato de CYP3A4",
+        "clinical_effect": "Inhibidores ↑ exposición (toxicidad); inductores ↓ exposición (fracaso)",
+        "recommendation": "Evitar o ajustar dosis; monitorizar toxicidad/eficacia",
+        "monitoring": "Clínica de toxicidad; PA; ECG si procede",
+        "contraindicated": false,
+        "evidence": "SEFH",
+        "source": "SEFH — Interacciones farmacológicas en el tratamiento oncológico",
+        "source_page": "ver documento SEFH",
+        "raw_text": "Sustrato CYP3A4: con inhibidores potentes ↑ exposición; con inductores ↓ exposición. Evitar o ajustar; monitorizar toxicidad."
+      }
+    ]
+  },
+  {
+    "drug": "ACALABRUTINIB",
+    "interactions": [
+      {
+        "with": "IBP / anti-H2 / antiácidos (pH gástrico)",
+        "mechanism": "pH dependiente para absorción",
+        "clinical_effect": "↓ AUC con IBP (↓ exposición)",
+        "recommendation": "Evitar IBP; con anti-H2 separar 2 h antes o 10 h después; antiácidos separar 2 h",
+        "monitoring": "Clínica de eficacia; revisar pauta gastroprotectora",
+        "contraindicated": false,
+        "evidence": "SEFH",
+        "source": "SEFH — Interacciones farmacológicas en el tratamiento oncológico",
+        "source_page": "ver documento SEFH",
+        "raw_text": "pH gástrico: IBP reducen absorción (↓ AUC). Evitar IBP; si anti-H2, tomar acalabrutinib 2 h antes o 10 h después; si antiácidos, separar 2 h."
+      },
+      {
+        "with": "Moduladores CYP3A4 (inhibidores/inductores)",
+        "mechanism": "Metabolismo por CYP3A4",
+        "clinical_effect": "Inhibidores ↑ exposición; inductores ↓ exposición",
+        "recommendation": "Evitar o ajustar; vigilar toxicidad/eficacia",
+        "monitoring": "Seguimiento clínico estrecho de toxicidad y respuesta",
+        "contraindicated": false,
+        "evidence": "SEFH",
+        "source": "SEFH — Interacciones farmacológicas en el tratamiento oncológico",
+        "source_page": "ver documento SEFH",
+        "raw_text": "CYP3A4: inhibidores potentes ↑ exposición; inductores ↓ exposición. Evitar o ajustar. Vigilar toxicidad/eficacia."
+      }
+    ]
+  }
+]
+
+
